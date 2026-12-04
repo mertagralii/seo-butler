@@ -19,8 +19,8 @@ dependency-free Node scripts.
 `npm test` green locally and the GitHub Actions test workflow green on the pushed branch.
 
 ## Oturum protokolü
-- Start: read `docs/durum.md`, the headings of `docs/kararlar.md`, and the coordinator's brief if one was given.
-- End: update `docs/durum.md` in the same commit as the work; add a `docs/kararlar.md` entry if Mert decided something; log any plugin mistake found in `docs/dogfood-capsle.md`; report in the format below.
+- Start: read `docs/durum.md`, the headings of `docs/kararlar.md`, and the task.
+- End: update `docs/durum.md` in the same commit as the work; add a `docs/kararlar.md` entry if Mert decided something; log any plugin mistake found in `docs/dogfood-capsle.md`.
 
 ## Ne zaman neyi oku
 | Situation | Read first |
@@ -33,7 +33,3 @@ dependency-free Node scripts.
 | Adding or renaming a checklist item | `references/checklist.md`, `references/state-schema.md`, `scripts/weights.json`, `tests/weights-sync.test.mjs` |
 | Dogfooding a real site | `docs/dogfood-capsle.md`, `docs/kararlar.md` |
 | Writing a commit | global CLAUDE.md commit rules |
-
-## Rapor formatı
-Every report to the coordinator uses: `Ne değişti` (files, commit), `Doğrulama` (commands + result,
-CI URL), `Açık sorular`, `Sonraki adım önerisi`.
